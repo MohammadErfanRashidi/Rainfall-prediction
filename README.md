@@ -2,15 +2,6 @@
 
 This notebook outlines the process of building a machine learning model to predict rainfall using various atmospheric and environmental features.
 
-## Table of Contents
-1. [Introduction](#introduction)
-2. [Data Loading and Initial Exploration](#data-loading-and-initial-exploration)
-3. [Data Preprocessing](#data-preprocessing)
-4. [Handling Class Imbalance](#handling-class-imbalance)
-5. [Model Training and Hyperparameter Tuning](#model-training-and-hyperparameter-tuning)
-6. [Model Evaluation](#model-evaluation)
-7. [Model Persistence](#model-persistence)
-
 ## 1. Introduction
 This project aims to develop a classification model that can predict whether there will be rainfall ('yes' or 'no') based on meteorological data. The primary goal is to demonstrate a typical machine learning workflow, including data cleaning, feature engineering, handling class imbalance, model training, and evaluation.
 
